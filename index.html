@@ -3,10 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prima mea pagină web</title>
+  <meta name="description" content="Catalog de servicii și echipamente tehnice.">
+  <title>Acasă | Proiect Web</title>
 </head>
 <body>
-  <h1>Salut! Aceasta este lucrarea1</h1>
-  <p>Pagina mea HTML funcționează în Visual Studio Code.</p>
+  <header>
+    <img src="img/logo.png" alt="Logo Proiect Web" width="120" height="60">
+    <nav>
+      <ul>
+        <li><a href="index.html" aria-current="page">Acasă</a></li>
+        <li><a href="servicii.html">Servicii</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="prezentare">
+      <h1>Soluții și echipamente tehnice</h1>
+      <p>Proiect de semestru construit cu HTML semantic, pregătit pentru filtrare dinamică și componente React.</p>
+      <figure>
+        <img src="img/hero.jpg" alt="Spațiu tehnic de lucru și testare echipamente" width="800" height="450">
+        <figcaption>Structura de bază a proiectului (Lucrarea 1).</figcaption>
+      </figure>
+    </section>
+
+    <section id="recomandari">
+      <h2>Elemente evidențiate</h2>
+      <article>
+        <h3>Audit și verificare instalații</h3>
+        <p>Inspectare, documentație și conformitate tehnică.</p>
+      </article>
+      <article>
+        <h3>Configurare și mentenanță</h3>
+        <p>Intervenții programate și suport tehnic.</p>
+      </article>
+      <p><a href="servicii.html">Vezi toate serviciile</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Proiect Web <a href="mailto:contact@exemplu.ro">contact@exemplu.ro</a></p>
+  </footer>
 </body>
 </html>

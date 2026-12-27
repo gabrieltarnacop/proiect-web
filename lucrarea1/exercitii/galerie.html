@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria Mea</title>
+</head>
+<body>
+  <!-- Corectat 1: lipsea structura obligatorie (DOCTYPE, html, head, meta charset și title). -->
+  <!-- Corectat 2: lipsa atributului alt la logo + nume fișier normalizat la litere mici. -->
+  <header>
+    <img src="img/logo.png" alt="Logo Galeria Mea" width="120" height="60">
+    <nav>
+      <ul>
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Galeria Mea</h1>
+
+    <!-- Corectat 3: săritura de la h1 direct la h4 este înlocuită cu h2. -->
+    <section id="portrete">
+      <h2>Portrete</h2>
+      <!-- Corectat 4: alt="Portret 1" era generic și numele fișierului avea majuscule. -->
+      <img src="img/portret-1.jpg" alt="Portret în lumină naturală" width="400" height="300">
+    </section>
+
+    <section id="natura">
+      <!-- Corectat 5: titlul și alt-ul nu corespundeau cu id="natura". -->
+      <h2>Fotografii din natură</h2>
+      <img src="img/natura-1.jpg" alt="Peisaj montan la apus" width="400" height="300">
+    </section>
+  </main>
+
+  <!-- Corectat 6: navigarea se face cu <a href="contact.html">, nu cu <button onclick=...>. -->
+  <!-- Corectat 7: lipsea <footer> și eticheta </html> era trunchiată. -->
+  <footer>
+    <p>&copy; 2026 Galeria Mea</p>
+  </footer>
+</body>
+</html>
